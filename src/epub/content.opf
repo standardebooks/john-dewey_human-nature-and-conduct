@@ -45,7 +45,7 @@
 		<meta property="term" refines="#subject-2">sh85058157</meta>
 		<meta property="schema:genre">Nonfiction</meta>
 		<meta property="schema:genre">Philosophy</meta>
-		<dc:abstract>Dewey applies the theory of pragmatism to morality, reason, and society.</dc:abstract>
+		<meta property="schema:abstract">Dewey applies the theory of pragmatism to morality, reason, and society.</meta>
 		<dc:description>
 			&lt;p&gt;Delivered as a series of lectures at Stanford University in the spring of 1918, the pragmatist &lt;a href="https://standardebooks.org/ebooks/john-dewey"&gt;John Dewey&lt;/a&gt; introduces a theory of morals that draws upon the observation that social environment plays a prominent role in the development of human thought and society.&lt;/p&gt;
 			&lt;p&gt;Dewey takes issue with the then-popular religious view that morality is an internal quality that can be separated from personal conduct and its effects on society. But, in classic pragmatic tradition, he also takes issue with the opposite extreme viewpoint: that observable outcomes are the only way to judge human conduct—or in other words, that “the end justifies the means.” Mechanically following instructions to produce a desired outcome misses something vitally human. These extreme views can be reconciled with the claim that while concrete material ends are important, the separation from intention is artificial.&lt;/p&gt;
